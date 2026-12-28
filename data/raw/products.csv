@@ -1,0 +1,47 @@
+product_id,product_name,category,price
+1,Original Blend,Hot Beverages,2.0
+2,Dark Roast,Hot Beverages,2.0
+3,Steeped Tea,Hot Beverages,2.5
+4,Iced Capp,Cold Beverages,4.25
+5,Hot Chocolate,Beverages,3.25
+6,Original Donut,Donuts,1.5
+7,Chocolate Dip Donut,Donuts,1.75
+8,Boston Cream Donut,Donuts,1.85
+9,Honey Cruller,Donuts,1.75
+10,Apple Fritter,Donuts,2.0
+11,French Vanilla,Hot Beverages,3.0
+12,Hot Chocolate (Specialty),Hot Beverages,3.0
+13,White Hot Chocolate,Hot Beverages,3.0
+14,Cappuccino,Hot Beverages,5.0
+15,Latte,Hot Beverages,5.0
+16,Iced Coffee,Cold Beverages,4.0
+17,Cold Brew,Cold Beverages,4.0
+18,Farmer Sausage Wrap,Breakfast Wrap,6.5
+19,Farmer Egg Wrap,Breakfast Wrap,6.5
+20,Farmer Bacon Wrap,Breakfast Wrap,6.5
+21,Farmer Sausage and Bacon Wrap,Breakfast Wrap,8.5
+22,Bacon Breakfast Sandwich,Breakfast Sandwich,5.5
+23,Sausage Breakfast Sandwich,Breakfast Sandwich,5.5
+24,Egg Breakfast Sandwich,Breakfast Sandwich,5.5
+25,Chicken Wrap,Lunch Wrap,7.5
+26,Chicken Bacon Wrap,Lunch Wrap,8.5
+27,Cilantro Chicken Wrap,Lunch Wrap,9.5
+28,Habanero Chicken Wrap,Lunch Wrap,9.5
+29,Turkey Sandwich,Lunch Sandwich,7.0
+30,Crispy Chicken Sandwich,Lunch Sandwich,6.0
+31,Supreme Stack,Lunch Sandwich,8.0
+32,Potato Wedges,Sides,2.75
+33,Hashbrown,Sides,2.0
+34,Plain Bagel,Bagels,2.0
+35,Everything Bagel,Bagels,2.25
+36,Sesame Bagel,Bagels,2.25
+37,12 Grain Bagel,Bagels,2.5
+38,Blueberry Muffin,Muffins,2.5
+39,Chocolate Chip Muffin,Muffins,2.5
+40,Fruit Explosion Muffin,Muffins,2.75
+41,Raisin Bran Muffin,Muffins,2.5
+42,Chocolate Glazed Timbits,Timbits,0.4
+43,Honey Dip Timbits,Timbits,0.4
+44,Birthday Cake Timbits,Timbits,0.4
+45,Sour Cream Glazed Timbits,Timbits,0.4
+46,Old Fashioned Plain Timbits,Timbits,0.4
