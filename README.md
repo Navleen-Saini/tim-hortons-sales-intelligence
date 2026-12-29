@@ -92,7 +92,7 @@ These figures are based on the synthetic dataset and are included to demonstrate
 
 - Only completed orders are included in revenue calculations.
 - Cancelled and refunded orders are excluded.
-- Average Order Value (AOV) is calculated as total revenue divided by completed orders.
+- Average Order Value is calculated as total revenue divided by completed orders.
 - Average daily revenue includes all 365 dates, including dates with no sales.
 - A zero-dollar item is allowed in the dataset to represent free products, such as water.
 - All demand patterns and sales figures are simulated.
@@ -113,6 +113,26 @@ I used SQL to answer business questions about sales performance, including:
 - What is the average daily revenue across the year?
 
 I also created SQL views to simplify reporting and connect the analysis to Power BI.
+
+## Business Insights
+
+### Revenue by Product Category
+
+- Lunch Wrap generated the highest revenue at $146,139, contributing approximately 19.8% of total revenue.
+- Breakfast Wrap ranked second with $114,781 in revenue.
+- Lunch Wrap and Breakfast Wrap together accounted for approximately 35.4% of total revenue.
+- Timbits generated the lowest category revenue at $8,159.20.
+
+These findings are based on the synthetic dataset and demonstrate how SQL and Power BI can be used to identify revenue patterns across product categories.
+
+### Top Products by Revenue
+
+- Habinaro Chicken Wrap ranked first, generating $39,491.50 in revenue.
+- Cilantro Chicken Wrap ranked second with $39,140 in revenue.
+- Eight of the ten highest-revenue products were wraps.
+- The eight wrap products in the top ten generated a combined $285,619, representing approximately 38.8% of total revenue.
+
+This analysis identifies the individual products contributing most to revenue in the synthetic dataset.
 
 
 ## How to Run the Project
