@@ -115,3 +115,88 @@ I used SQL to answer business questions about sales performance, including:
 I also created SQL views to simplify reporting and connect the analysis to Power BI.
 
 
+## How to Run the Project
+
+### Prerequisites
+
+Install the following:
+
+- Python 3.10 or later
+- PostgreSQL
+- Power BI Desktop (optional, to explore the dashboard)
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Navleen-Saini/tim-hortons-sales-intelligence.git
+cd tim-hortons-sales-intelligence
+```
+
+### 2. Set up the Python environment
+
+```bash
+python -m venv venv
+```
+
+Activate the environment:
+
+**Windows:**
+```powershell
+venv\Scripts\Activate.ps1
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Configure database credentials
+
+Create a copy of `.env.example` and rename it to `.env`.
+
+Update the database credentials in `.env`:
+
+```env
+DB_HOST=localhost
+DB_NAME=tim_hortons_sales
+DB_USER=postgres
+DB_PASSWORD=your_password_here
+DB_PORT=5432
+```
+
+### 4. Create the PostgreSQL database
+
+Create a database named `tim_hortons_sales`.
+
+Run `sql/schema.sql` to create the tables.
+
+### 5. Load the data
+
+The generated CSV files are already included in `data/raw/`.
+
+Insert one store record into the `stores` table with `store_id = 1` before loading orders.
+
+Run the Python loading scripts from the project root in this order:
+
+```bash
+python scripts/load_dates.py
+python scripts/load_products.py
+python scripts/load_orders.py
+python scripts/load_order_details.py
+```
+
+### 6. Create SQL views
+
+Run `sql/views.sql` in PostgreSQL.
+
+You can then run the queries in `sql/analysis.sql` to explore the sales data.
+
+### 7. Open the Power BI dashboard
+
+Open `powerbi/tim_hortons_sales_dashboard.pbix` using Power BI Desktop.
+
+If prompted, connect to your PostgreSQL database using your local connection settings.
+
+The dashboard PDF is also available in the `powerbi/` folder.
+\ No newline at the end of file
